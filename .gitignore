@@ -9,7 +9,9 @@ dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# Native (генерується з app.json через expo prebuild / run:ios)
+/ios
+/android
 .kotlin/
 *.orig.*
 *.jks

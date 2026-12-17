@@ -1,3 +1,5 @@
+> **Project rules live in `Rules.md` and take precedence over this file.** In particular, this course project uses React Navigation (not Expo Router), entry point `src/app/App.tsx`, and an adapted Feature-Sliced Design layout under `src/` (`app → screens → widgets → features → entities → shared`). Ignore the "Navigation & Routing" section below.
+
 This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
 
 ## Expo has changed — do not trust your training data
